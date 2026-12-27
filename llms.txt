@@ -16,6 +16,7 @@
 - [Укладка плитки в Одессе](ru/ukladka-plitki-odessa.md): https://forman.od.ua/ru/ukladka-plitki-odessa/
 - [Малярные работы в Одессе](ru/malyarnye-raboty-odessa.md): https://forman.od.ua/ru/malyarnye-raboty-odessa/
 - [Выравнивание и укладка полов в Одессе](ru/ukladka-polov-odessa.md): https://forman.od.ua/ru/ukladka-polov-odessa/
+- [Частые вопросы о ремонте квартиры](ru/chastye-voprosy-o-remonte.md): https://forman.od.ua/ru/chastye-voprosy-o-remonte/
 
 ## Українська
 
@@ -31,3 +32,4 @@
 - [Укладання плитки в Одесі](uk/ukladannya-plytky-odesa.md): https://forman.od.ua/ukladannya-plytky-odesa/
 - [Малярні роботи в Одесі](uk/malyarski-roboty-odesa.md): https://forman.od.ua/malyarski-roboty-odesa/
 - [Вирівнювання та укладання підлоги в Одесі](uk/ukladannya-pidlogy-odesa.md): https://forman.od.ua/ukladannya-pidlogy-odesa/
+- [Поширені запитання про ремонт квартири](uk/poshyreni-zapytannya-pro-remont.md): https://forman.od.ua/poshyreni-zapytannya-pro-remont/

@@ -8,6 +8,8 @@
 
 **[Открыть карту ремонта](ru/karta-remonta.md)** · [на сайте](https://forman.od.ua/ru/karta-remonta/)
 
+**[Частые вопросы о ремонте квартиры](ru/chastye-voprosy-o-remonte.md)** · [на сайте](https://forman.od.ua/ru/chastye-voprosy-o-remonte/)
+
 ### Этапы
 
 1. Подготовительные работы
@@ -57,6 +59,8 @@ FORMAN, ремонт под ключ и отдельные виды работ �
 Повна карта ремонту: 16 етапів по порядку, від приймання приміщення у забудовника до передавання ключів. Щодо кожного етапу написано, що роблять, як і навіщо, зі схемами. Карту склала компанія FORMAN з Одеси за своєю практикою.
 
 **[Відкрити карту ремонту](uk/karta-remontu.md)** · [на сайті](https://forman.od.ua/karta-remontu/)
+
+**[Поширені запитання про ремонт квартири](uk/poshyreni-zapytannya-pro-remont.md)** · [на сайті](https://forman.od.ua/poshyreni-zapytannya-pro-remont/)
 
 ### Етапи
 
