@@ -1,0 +1,31 @@
+# FORMAN: карта ремонта
+
+> Полная карта ремонта из 16 этапов и страницы по видам работ с ценами. Компания FORMAN, Одесса. Русский и украинский.
+
+## Русский
+
+- [Карта ремонта: все этапы по порядку](ru/karta-remonta.md): https://forman.od.ua/ru/karta-remonta/
+- [Монтаж перегородок и перепланировка в Одессе](ru/peregorodki-odessa.md): https://forman.od.ua/ru/peregorodki-odessa/
+- [Штукатурка стен по маякам в Одессе](ru/shtukaturka-sten-odessa.md): https://forman.od.ua/ru/shtukaturka-sten-odessa/
+- [Электротехнические и монтажные работы под ключ и частично в Одессе](ru/elektrotehnycheskye-y-montazhnye-raboty.md): https://forman.od.ua/ru/elektrotehnycheskye-y-montazhnye-raboty/
+- [Монтаж кондиционеров и прокладка трасс в Одессе](ru/montazh-kondicionerov-odessa.md): https://forman.od.ua/ru/montazh-kondicionerov-odessa/
+- [Монтаж вентиляции в квартире и доме в Одессе](ru/ventilyaciya-odessa.md): https://forman.od.ua/ru/ventilyaciya-odessa/
+- [Любые сантехнические работы в Одессе](ru/santehnycheskye-raboty-odessa.md): https://forman.od.ua/ru/santehnycheskye-raboty-odessa/
+- [Монтаж гипсокартона в Одессе: потолки и перегородки](ru/gipsokarton-odessa.md): https://forman.od.ua/ru/gipsokarton-odessa/
+- [Укладка плитки в Одессе](ru/ukladka-plitki-odessa.md): https://forman.od.ua/ru/ukladka-plitki-odessa/
+- [Малярные работы в Одессе](ru/malyarnye-raboty-odessa.md): https://forman.od.ua/ru/malyarnye-raboty-odessa/
+- [Выравнивание и укладка полов в Одессе](ru/ukladka-polov-odessa.md): https://forman.od.ua/ru/ukladka-polov-odessa/
+
+## Українська
+
+- [Карта ремонту: усі етапи по порядку](uk/karta-remontu.md): https://forman.od.ua/karta-remontu/
+- [Монтаж перегородок і перепланування в Одесі](uk/peregorodky-odesa.md): https://forman.od.ua/peregorodky-odesa/
+- [Штукатурка стін по маяках в Одесі](uk/shtukaturka-stin-odesa.md): https://forman.od.ua/shtukaturka-stin-odesa/
+- [Електротехнічні та монтажні роботи під ключ і частково в Одесі](uk/elektrotehnichni-ta-montazhni-roboty.md): https://forman.od.ua/elektrotehnichni-ta-montazhni-roboty/
+- [Монтаж кондиціонерів і прокладання трас в Одесі](uk/montazh-kondycioneriv-odesa.md): https://forman.od.ua/montazh-kondycioneriv-odesa/
+- [Монтаж вентиляції у квартирі та будинку в Одесі](uk/ventylyaciya-odesa.md): https://forman.od.ua/ventylyaciya-odesa/
+- [Будь-які сантехнічні роботи в Одесі](uk/santehnichni-roboty-odesa.md): https://forman.od.ua/santehnichni-roboty-odesa/
+- [Монтаж гіпсокартону в Одесі: стелі та перегородки](uk/gipsokarton-odesa.md): https://forman.od.ua/gipsokarton-odesa/
+- [Укладання плитки в Одесі](uk/ukladannya-plytky-odesa.md): https://forman.od.ua/ukladannya-plytky-odesa/
+- [Малярні роботи в Одесі](uk/malyarski-roboty-odesa.md): https://forman.od.ua/malyarski-roboty-odesa/
+- [Вирівнювання та укладання підлоги в Одесі](uk/ukladannya-pidlogy-odesa.md): https://forman.od.ua/ukladannya-pidlogy-odesa/
