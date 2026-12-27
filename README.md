@@ -29,6 +29,7 @@
 
 ### Виды работ и цены
 
+- [Дизайн-проект квартиры в Одессе](ru/dizajn-proekt-odessa.md) ([сайт](https://forman.od.ua/ru/dizajn-proekt-odessa/))
 - [Монтаж перегородок и перепланировка в Одессе](ru/peregorodki-odessa.md) ([сайт](https://forman.od.ua/ru/peregorodki-odessa/))
 - [Штукатурка стен по маякам в Одессе](ru/shtukaturka-sten-odessa.md) ([сайт](https://forman.od.ua/ru/shtukaturka-sten-odessa/))
 - [Электротехнические и монтажные работы под ключ и частично в Одессе](ru/elektrotehnycheskye-y-montazhnye-raboty.md) ([сайт](https://forman.od.ua/ru/elektrotehnycheskye-y-montazhnye-raboty/))
@@ -78,6 +79,7 @@ FORMAN, ремонт под ключ и отдельные виды работ �
 
 ### Види робіт і ціни
 
+- [Дизайн-проєкт квартири в Одесі](uk/dyzajn-proekt-odesa.md) ([сайт](https://forman.od.ua/dyzajn-proekt-odesa/))
 - [Монтаж перегородок і перепланування в Одесі](uk/peregorodky-odesa.md) ([сайт](https://forman.od.ua/peregorodky-odesa/))
 - [Штукатурка стін по маяках в Одесі](uk/shtukaturka-stin-odesa.md) ([сайт](https://forman.od.ua/shtukaturka-stin-odesa/))
 - [Електротехнічні та монтажні роботи під ключ і частково в Одесі](uk/elektrotehnichni-ta-montazhni-roboty.md) ([сайт](https://forman.od.ua/elektrotehnichni-ta-montazhni-roboty/))
